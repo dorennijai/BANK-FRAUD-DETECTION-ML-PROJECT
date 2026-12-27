@@ -1,4 +1,5 @@
 flask>=3.0.0
+gunicorn
 scikit-learn>=1.5.2
 joblib>=1.4.2
 numpy>=1.26.4
